@@ -36,6 +36,7 @@ Tools, data and reading for choosing a name, checking whether it is free, learni
 - [RDAP.org](https://about.rdap.org/) - Redirect service that sends RDAP queries to the right registry.
 - [ViewDNS.info](https://viewdns.info/) - A set of DNS and domain lookups in one site.
 - [who.is](https://who.is/) - Registration lookup with DNS records.
+- [Landrush](https://fuccsacc.github.io/landrush/) - Checks candidate domain names against supported registries in the browser and displays registration details from RDAP.
 
 ## Expiring and dropped domains
 
